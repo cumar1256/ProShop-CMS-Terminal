@@ -1,0 +1,6 @@
+{
+  "name": "ProShop CMS",
+  "description": "High-fidelity responsive product catalog, stock logs, Point-of-Sale terminal checkout, and interactive corporate analytics dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
